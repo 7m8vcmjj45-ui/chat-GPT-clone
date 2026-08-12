@@ -1,0 +1,55 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.input {
+    text-align: center;
+    font-size: 24px;
+    font-family: Arial, sans-serif;
+}
+
+.input_box {
+    width: 500px;
+    height: 40px;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: rgb(0, 0, 0, 20%) 0px 0px 10px;
+    padding: 0 10px;
+    margin: 20px auto;
+}
+
+.button-add {
+    width: 20px;
+    height: 20px;
+    border: none;
+    color: black;
+    font-size: 16px;
+    background: none;
+}
+
+.textarea-question {
+    text-align: left;
+    width: 400px;
+    height: 20px;
+    font-size: 16px;
+    border: none;
+    resize: none;
+}
+
+.button-send {
+    width: 20px;
+    height: 20px;
+
+    border: none;
+    border-radius: 50%;
+
+    color: white;
+    font-size: 16px;
+    background: black;
+}
