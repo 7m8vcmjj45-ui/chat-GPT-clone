@@ -11,18 +11,15 @@
 
 <body>
     <div class="container">
-        <div class="input">
-            <h1>どこから始めましょうか？</h1>
-            <div class="input_box">
-                <h2 class="button-add">+</h2>
-                <textarea class="textarea-question" rows="1" cols="50" wrap="hard"
-                    placeholder="chatGPTにメッセージ"></textarea>
-                <button class="button-send">↑</button>
-            </div>
+        <h1 class="pageWait">どこから始めましょうか？</h1>
+        <div class="pageExecute"></div>
+        <div class="input_wait">
+            <h2 class="button-addfile">+</h2>
+            <textarea class="textarea-question" rows="1" cols="50" wrap="hard" placeholder="chatGPTにメッセージ"></textarea>
+            <button class="button-send">↑</button>
         </div>
     </div>
-
-    <div id="output"></div>
+    <script src="script.js"></script>
 </body>
 
 </html>
